@@ -1,0 +1,5 @@
+{
+  "name": "BGMI Achievement Maker",
+  "description": "Generate and customize personalized BGMI achievement badges using Gemini 2.5 Flash Image AI.",
+  "requestFramePermissions": []
+}
